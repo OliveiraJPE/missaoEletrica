@@ -8,7 +8,7 @@ const alunos = [
     "Carga_horaria": "40h.",
     "Periodo": "Setembro/Novembro de 2026.",
     "Local": "Axe Prados Verdes, Prados Verdes, km 34, Rodovia Rio-São Paulo, Nova Iguaçú.",
-      "Realização": "Projeto Axe Prados Verdes.",
+      "Realizacao": "Projeto Axe Prados Verdes.",
       "Parceria":"MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "AXE20311780750", 
@@ -16,7 +16,7 @@ const alunos = [
     "Carga_horaria": "40h.",
     "Periodo": "Setembro/Novembro de 2026.",
     "Local": "Axe Prados Verdes, Prados Verdes, km 34, Rodovia Rio-São Paulo, Nova Iguaçú.",
-      "Realização": "Projeto Axe Prados Verdes.",
+      "Realizacao": "Projeto Axe Prados Verdes.",
       "Parceria":"MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "AXE10270506462", 
@@ -24,7 +24,7 @@ const alunos = [
     "Carga_horaria": "40h.",
     "Periodo": "Setembro/Novembro de 2026.",
     "Local": "Axe Prados Verdes, Prados Verdes, km 34, Rodovia Rio-São Paulo, Nova Iguaçú.",
-      "Realização": "Projeto Axe Prados Verdes.",
+      "Realizacao": "Projeto Axe Prados Verdes.",
       "Parceria":"MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "AXE05616854441", 
@@ -32,7 +32,7 @@ const alunos = [
     "Carga_horaria": "40h.",
     "Periodo": "Setembro/Novembro de 2026.",
     "Local": "Axe Prados Verdes, Prados Verdes, km 34, Rodovia Rio-São Paulo, Nova Iguaçú.",
-      "Realização": "Projeto Axe Prados Verdes.",
+      "Realizacao": "Projeto Axe Prados Verdes.",
       "Parceria": "MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    
@@ -41,7 +41,7 @@ const alunos = [
     "Carga_horaria": "10h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Axe Prados Verdes, Prados Verdes, km 34, Rodovia Rio-São Paulo, Nova Iguaçú.",
-      "Realização": "Projeto Axe Prados Verdes.",
+      "Realizacao": "Projeto Axe Prados Verdes.",
       "Parceria":"MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "pv0000003", 
@@ -49,7 +49,7 @@ const alunos = [
     "Carga_horaria": "10h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Axe Prados Verdes, Prados Verdes, km 34, Rodovia Rio-São Paulo, Nova Iguaçú.",
-      "Realização": "Projeto Axe Prados Verdes.",
+      "Realizacao": "Projeto Axe Prados Verdes.",
       "Parceria": "MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "pv0000004", 
@@ -57,7 +57,7 @@ const alunos = [
     "Carga_horaria": "10h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Axe Prados Verdes, Prados Verdes, km 34, Rodovia Rio-São Paulo, Nova Iguaçú.",
-      "Realização": "Projeto Axe Prados Verdes.",
+      "Realizacao": "Projeto Axe Prados Verdes.",
       "Parceria": "MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "pv0000005", 
@@ -65,7 +65,7 @@ const alunos = [
     "Carga_horaria": "10h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Axe Prados Verdes, Prados Verdes, km 34, Rodovia Rio-São Paulo, Nova Iguaçú.",
-      "Realização": "Projeto Axe Prados Verdes.",
+      "Realizacao": "Projeto Axe Prados Verdes.",
       "Parceria": "MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "pv0000006", 
@@ -73,7 +73,7 @@ const alunos = [
     "Carga_horaria": "10h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Axe Prados Verdes, Prados Verdes, km 34, Rodovia Rio-São Paulo, Nova Iguaçú.",
-      "Realização": "Projeto Axe Prados Verdes.",
+      "Realizacao": "Projeto Axe Prados Verdes.",
       "Parceria": "MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "pv0000007", 
@@ -81,7 +81,7 @@ const alunos = [
     "Carga_horaria": "10h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Axe Prados Verdes, Prados Verdes, km 34, Rodovia Rio-São Paulo, Nova Iguaçú.",
-      "Realização": "Projeto Axe Prados Verdes.",
+      "Realizacao": "Projeto Axe Prados Verdes.",
       "Parceria": "MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "pv0000008", 
@@ -89,7 +89,7 @@ const alunos = [
     "Carga_horaria": "10h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Axe Prados Verdes, Prados Verdes, km 34, Rodovia Rio-São Paulo, Nova Iguaçú.",
-      "Realização": "Projeto Axe Prados Verdes.",
+      "Realizacao": "Projeto Axe Prados Verdes.",
       "Parceria": "MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "pv0000009", 
@@ -97,7 +97,7 @@ const alunos = [
     "Carga_horaria": "10h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Axe Prados Verdes, Prados Verdes, km 34, Rodovia Rio-São Paulo, Nova Iguaçú.",
-      "Realização": "Projeto Axe Prados Verdes.",
+      "Realizacao": "Projeto Axe Prados Verdes.",
       "Parceria": "MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "pv0000010", 
@@ -105,7 +105,7 @@ const alunos = [
     "Carga_horaria": "10h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Axe Prados Verdes, Prados Verdes, km 34, Rodovia Rio-São Paulo, Nova Iguaçú.",
-      "Realização": "Projeto Axe Prados Verdes.",
+      "Realizacao": "Projeto Axe Prados Verdes.",
       "Parceria": "MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "pv0000011", 
@@ -113,7 +113,7 @@ const alunos = [
     "Carga_horaria": "10h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Axe Prados Verdes, Prados Verdes, km 34, Rodovia Rio-São Paulo, Nova Iguaçú.",
-      "Realização": "Projeto Axe Prados Verdes.",
+      "Realizacao": "Projeto Axe Prados Verdes.",
       "Parceria": "MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "pv0000012", 
@@ -121,7 +121,7 @@ const alunos = [
     "Carga_horaria": "10h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Axe Prados Verdes, Prados Verdes, km 34, Rodovia Rio-São Paulo, Nova Iguaçú.",
-      "Realização": "Projeto Axe Prados Verdes.",
+      "Realizacao": "Projeto Axe Prados Verdes.",
       "Parceria": "MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "pv0000013", 
@@ -129,7 +129,7 @@ const alunos = [
     "Carga_horaria": "10h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Axe Prados Verdes, Prados Verdes, km 34, Rodovia Rio-São Paulo, Nova Iguaçú.",
-      "Realização": "Projeto Axe Prados Verdes.",
+      "Realizacao": "Projeto Axe Prados Verdes.",
       "Parceria": "MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "pv0000014", 
@@ -137,7 +137,7 @@ const alunos = [
     "Carga_horaria": "10h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Axe Prados Verdes, Prados Verdes, km 34, Rodovia Rio-São Paulo, Nova Iguaçú.",
-      "Realização": "Projeto Axe Prados Verdes.",
+      "Realizacao": "Projeto Axe Prados Verdes.",
       "Parceria": "MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "pv0000015", 
@@ -145,7 +145,7 @@ const alunos = [
     "Carga_horaria": "10h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Axe Prados Verdes, Prados Verdes, km 34, Rodovia Rio-São Paulo, Nova Iguaçú.",
-      "Realização": "Projeto Axe Prados Verdes.",
+      "Realizacao": "Projeto Axe Prados Verdes.",
       "Parceria": "MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "pv0000016", 
@@ -153,7 +153,7 @@ const alunos = [
     "Carga_horaria": "10h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Axe Prados Verdes, Prados Verdes, km 34, Rodovia Rio-São Paulo, Nova Iguaçú.",
-      "Realização": "Projeto Axe Prados Verdes.",
+      "Realizacao": "Projeto Axe Prados Verdes.",
       "Parceria": "MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "pv0000017", 
@@ -161,7 +161,7 @@ const alunos = [
     "Carga_horaria": "10h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Brisa Mar, Itaguaí - RJ.",
-      "Realização": "Projeto social Brisa Mar.",
+      "Realizacao": "Projeto social Brisa Mar.",
       "Parceria": "MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "pv0000018", 
@@ -169,7 +169,7 @@ const alunos = [
     "Carga_horaria": "10h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Brisa Mar, Itaguaí - RJ.",
-      "Realização": "Projeto social Brisa Mar.",
+      "Realizacao": "Projeto social Brisa Mar.",
       "Parceria": "MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "pv0000019", 
@@ -177,7 +177,7 @@ const alunos = [
     "Carga_horaria": "10h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Brisa Mar, Itaguaí - RJ.",
-      "Realização": "Projeto social Brisa Mar.",
+      "Realizacao": "Projeto social Brisa Mar.",
       "Parceria": "MF-EBD - CNPJ: 50.495.500/0001-10."
    },
 
@@ -186,7 +186,7 @@ const alunos = [
     "Carga_horaria": "10h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Brisa Mar, Itaguaí - RJ.",
-    "Realização": "Projeto social Brisa Mar.",
+    "Realizacao": "Projeto social Brisa Mar.",
     "Parceria": "MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "pv0000021", 
@@ -194,7 +194,7 @@ const alunos = [
     "Carga_horaria": "10h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Brisa Mar, Itaguaí - RJ.",
-      "Realização": "Projeto social Brisa Mar.",
+      "Realizacao": "Projeto social Brisa Mar.",
       "Parceria":"MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "pmec0000022", 
@@ -202,7 +202,7 @@ const alunos = [
     "Carga_horaria": "40h.",
     "Periodo": "Setembro/Dezembro de 2024.",
     "Local": "Itaguaí - RJ.",
-      "Realização":"Missão Educação.",
+      "Realizacao":"Missão Educação.",
       "Parceria":"MF-EBD - CNPJ: 50.495.500/0001-10."
    },
    { "cod": "pv0000001", 
@@ -210,7 +210,7 @@ const alunos = [
     "Carga_horaria": "xxh.",
     "Periodo": "xxxxxxxxxxxxxx de 2020.",
     "Local": "xxxxxxxxxxxxxxxxxxxx.",
-    "Realização":"xxxxxxxxxxxxxxxxxxxx.",
+    "Realizacao":"xxxxxxxxxxxxxxxxxxxx.",
     "Parceria":"MF-EBD - CNPJ: 50.495.500/0001-10."
    },
   {  "cod": "pb0000002", 
@@ -218,7 +218,7 @@ const alunos = [
       "Carga_horaria": "10h.",
       "Periodo": "Setembro a Outubro de 2024.",
       "Local": "Axe Prados Verdes, Prados Verdes, km 34, Rodovia Rio-São Paulo, Nova Iguaçú.",
-      "Realização":"Projeto Axe Prados Verdes.",
+      "Realizacao":"Projeto Axe Prados Verdes.",
       "Parceria":"MF-EBD - CNPJ: 50.495.500/0001-10." }
 ];
 
@@ -241,7 +241,7 @@ function buscarCertificado() {
 
   // Exibir o resultado
   if (codEncontrado) {
-    resultadoDiv.innerHTML = `Código: ${codEncontrado.cod} <br> Nome: ${codEncontrado.Nome} <br> Carga horária: ${codEncontrado.Carga_horaria} <br> Período: ${codEncontrado.Periodo} <br> Local: ${codEncontrado.Local} <br> Projeto: ${codEncontrado.Projeto} <br> Realização: ${codEncontrado.Parceria}`;
+    resultadoDiv.innerHTML = `Código: ${codEncontrado.cod} <br> Nome: ${codEncontrado.Nome} <br> Carga horária: ${codEncontrado.Carga_horaria} <br> Período: ${codEncontrado.Periodo} <br> Local: ${codEncontrado.Local} <br> Projeto: ${codEncontrado.Projeto} <br> Realizacao: ${codEncontrado.Parceria}`;
   } else {
     resultadoDiv.innerHTML = 'Nenhum Certificado encontrado. Insira o código que consta abaixo do QRCode no verso do Certificado.';
   }
