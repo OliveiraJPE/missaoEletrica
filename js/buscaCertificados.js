@@ -290,7 +290,7 @@ function buscarCertificado() {
 
   // Exibir o resultado
   if (codEncontrado) {
-    resultadoDiv.innerHTML = `Código: ${codEncontrado.cod} <br> Nome: ${codEncontrado.Nome} <br> Carga horária: ${codEncontrado.Carga_horaria} <br> Período: ${codEncontrado.Periodo} <br> Local: ${codEncontrado.Local} <br> Projeto: ${codEncontrado.Projeto} <br> Realizacao: ${codEncontrado.Parceria}`;
+    resultadoDiv.innerHTML = `Código: ${codEncontrado.cod} <br> Nome: ${codEncontrado.Nome} <br> Carga horária: ${codEncontrado.Carga_horaria} <br> Período: ${codEncontrado.Periodo} <br> Local: ${codEncontrado.Local} <br> Realizacao: ${codEncontrado.Realizacao} <br> Parceria: ${codEncontrado.Parceria}`;
   } else {
     resultadoDiv.innerHTML =
       "Nenhum Certificado encontrado. Insira o código que consta abaixo do QRCode no verso do Certificado.";
