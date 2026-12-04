@@ -4,7 +4,7 @@
 const alunos = [
   {
     cod: "AXE17549001782",
-    Nome: "Certificamos que Leilane Cristina Guilherme de Oliveira, CPF: 175.490.017-82, participou do Curso de Instalações Elétricas Prediais de Baixa Tensão - MOD I.",
+    Nome: "Certificamos que Leilane Cristina Guilherme de Oliveira, CPF: 175.490.017-82, concluiu o Curso de Instalações Elétricas Prediais de Baixa Tensão - MOD I.",
     Carga_horaria: "40h.",
     Periodo: "Setembro/Novembro de 2026.",
     Local:
@@ -14,7 +14,7 @@ const alunos = [
   },
   {
     cod: "AXE20311780750",
-    Nome: "Certificamos que Gabriel da Silva Villete, CPF: 203.117.807-50, participou do Curso de Instalações Elétricas Prediais de Baixa Tensão - MOD I.",
+    Nome: "Certificamos que Gabriel da Silva Villete, CPF: 203.117.807-50, concluiu o Curso de Instalações Elétricas Prediais de Baixa Tensão - MOD I.",
     Carga_horaria: "40h.",
     Periodo: "Setembro/Novembro de 2026.",
     Local:
@@ -24,7 +24,7 @@ const alunos = [
   },
   {
     cod: "AXE10270506462",
-    Nome: "Certificamos que  Rafael Soares de Azevedo, CPF:102.705.064-62, participou do Curso de Instalações Elétricas Prediais de Baixa Tensão - MOD I.",
+    Nome: "Certificamos que  Rafael Soares de Azevedo, CPF:102.705.064-62, concluiu o Curso de Instalações Elétricas Prediais de Baixa Tensão - MOD I.",
     Carga_horaria: "40h.",
     Periodo: "Setembro/Novembro de 2026.",
     Local:
@@ -34,7 +34,7 @@ const alunos = [
   },
   {
     cod: "AXE05616854441",
-    Nome: "Certificamos que Maria da Guia Soares, CPF: 056.168.544-41, participou do Curso de Instalações Elétricas Prediais de Baixa Tensão - MOD I.",
+    Nome: "Certificamos que Maria da Guia Soares, CPF: 056.168.544-41, concluiu o Curso de Instalações Elétricas Prediais de Baixa Tensão - MOD I.",
     Carga_horaria: "40h.",
     Periodo: "Setembro/Novembro de 2026.",
     Local:
