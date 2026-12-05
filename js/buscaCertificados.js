@@ -287,10 +287,23 @@ function buscarCertificado() {
   const codEncontrado = alunos.find(
     (aluno) => aluno.cod.toLowerCase() === codBusca.toLowerCase(),
   );
-
+                   
   // Exibir o resultado
   if (codEncontrado) {
-    resultadoDiv.innerHTML = `Código: ${codEncontrado.cod} <br> Nome: ${codEncontrado.Nome} <br> Carga horária: ${codEncontrado.Carga_horaria} <br> Período: ${codEncontrado.Periodo} <br> Local: ${codEncontrado.Local} <br> Realizacao: ${codEncontrado.Realizacao} <br> Parceria: ${codEncontrado.Parceria}`;
+    resultadoDiv.innerHTML = 
+    `Código: ${codEncontrado.cod} <br> 
+    Nome: ${codEncontrado.Nome} <br> 
+    Carga horária: ${codEncontrado.Carga_horaria} <br> 
+    Período: ${codEncontrado.Periodo} <br> 
+    Local: ${codEncontrado.Local} <br> 
+    Realizacao: ${codEncontrado.Realizacao} <br> 
+    Parceria: ${codEncontrado.Parceria}<br><br>
+
+      <a href="../../pdfs/certificados/${encodeURIComponent(codEncontrado.cod)}.pdf" target="_blank" rel="noopener noreferrer" download="${codEncontrado.cod}.pdf" class="btn btn-outline-dark" tabindex="-1" role="button">
+        Abrir Certificado
+      </a>
+
+    `;
   } else {
     resultadoDiv.innerHTML =
       "Nenhum Certificado encontrado. Insira o código que consta abaixo do QRCode no verso do Certificado.";
